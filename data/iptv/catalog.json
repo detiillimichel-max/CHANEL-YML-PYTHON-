@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T06:17:45.452367+00:00",
+  "updated_at": "2026-12-26T17:45:34.450283+00:00",
   "item_count": 1254,
   "items": [
     {
@@ -3754,12 +3754,12 @@
       "source": "https://github.com/sulthanpamenan/IPTV_Master",
       "playlist_url": "https://raw.githubusercontent.com/sulthanpamenan/IPTV_Master/main/freelivesports-tv/playlist.m3u",
       "format": "m3u",
-      "discovered_at": "2026-12-12T05:58:27.682759+00:00",
-      "checked_at": "2026-12-12T05:58:27.682759+00:00",
-      "availability": "accessible",
+      "discovered_at": "2026-12-26T17:45:34.262896+00:00",
+      "checked_at": "2026-12-26T17:45:34.262896+00:00",
+      "availability": "unavailable",
       "playback_status": "not_confirmed",
       "source_type": "github_repository",
-      "validation": "invalid_m3u"
+      "validation": "not_checked"
     },
     {
       "id": "02b0dc56ed22cee26ec7",
@@ -3767,12 +3767,12 @@
       "source": "https://github.com/sulthanpamenan/IPTV_Master",
       "playlist_url": "https://raw.githubusercontent.com/sulthanpamenan/IPTV_Master/main/padang-tv/playlist.m3u",
       "format": "m3u",
-      "discovered_at": "2026-12-09T11:43:33.725460+00:00",
-      "checked_at": "2026-12-09T11:43:33.725460+00:00",
-      "availability": "accessible",
+      "discovered_at": "2026-12-26T17:45:34.262896+00:00",
+      "checked_at": "2026-12-26T17:45:34.262896+00:00",
+      "availability": "unavailable",
       "playback_status": "not_confirmed",
       "source_type": "github_repository",
-      "validation": "invalid_m3u"
+      "validation": "not_checked"
     },
     {
       "id": "c334d2cc0c1a8381943e",
@@ -3780,12 +3780,12 @@
       "source": "https://github.com/sulthanpamenan/IPTV_Master",
       "playlist_url": "https://raw.githubusercontent.com/sulthanpamenan/IPTV_Master/main/playlist.m3u8",
       "format": "m3u8",
-      "discovered_at": "2026-12-12T05:58:27.682759+00:00",
-      "checked_at": "2026-12-12T05:58:27.682759+00:00",
-      "availability": "accessible",
+      "discovered_at": "2026-12-26T17:45:34.262896+00:00",
+      "checked_at": "2026-12-26T17:45:34.262896+00:00",
+      "availability": "unavailable",
       "playback_status": "not_confirmed",
       "source_type": "github_repository",
-      "validation": "invalid_m3u"
+      "validation": "not_checked"
     },
     {
       "id": "8b8b69ce674f868f4398",
@@ -3793,12 +3793,12 @@
       "source": "https://github.com/sulthanpamenan/IPTV_Master",
       "playlist_url": "https://raw.githubusercontent.com/sulthanpamenan/IPTV_Master/main/pluto-tv/playlist.m3u",
       "format": "m3u",
-      "discovered_at": "2026-12-12T05:58:27.682759+00:00",
-      "checked_at": "2026-12-12T05:58:27.682759+00:00",
-      "availability": "accessible",
+      "discovered_at": "2026-12-26T17:45:34.262896+00:00",
+      "checked_at": "2026-12-26T17:45:34.262896+00:00",
+      "availability": "unavailable",
       "playback_status": "not_confirmed",
       "source_type": "github_repository",
-      "validation": "invalid_m3u"
+      "validation": "not_checked"
     },
     {
       "id": "88a859a97be51441dae8",
@@ -3806,12 +3806,12 @@
       "source": "https://github.com/sulthanpamenan/IPTV_Master",
       "playlist_url": "https://raw.githubusercontent.com/sulthanpamenan/IPTV_Master/main/vod.m3u8",
       "format": "m3u8",
-      "discovered_at": "2026-12-12T05:58:27.682759+00:00",
-      "checked_at": "2026-12-12T05:58:27.682759+00:00",
-      "availability": "accessible",
+      "discovered_at": "2026-12-26T17:45:34.262896+00:00",
+      "checked_at": "2026-12-26T17:45:34.262896+00:00",
+      "availability": "unavailable",
       "playback_status": "not_confirmed",
       "source_type": "github_repository",
-      "validation": "invalid_m3u"
+      "validation": "not_checked"
     },
     {
       "id": "f715a3b04ac45e5228da",
